@@ -17,7 +17,7 @@
   "dependencies": {
     "@typed-sql/core": "workspace:*",
     "@typed-sql/mysql": "workspace:*",
-    "mysql2": "3.24.6",
+    "mysql2": "3.25.0",
     "valibot": "1.5.0"
   },
   "devDependencies": {
