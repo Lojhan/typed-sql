@@ -16,7 +16,7 @@
     "@typed-sql/core": "workspace:*",
     "@typed-sql/mysql": "workspace:*",
     "@typed-sql/ts-bridge": "workspace:*",
-    "mysql2": "3.24.6"
+    "mysql2": "3.25.0"
   },
   "devDependencies": {
     "poku": "4.5.0",
